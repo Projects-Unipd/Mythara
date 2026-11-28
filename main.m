@@ -24,8 +24,8 @@ fprintf('Loaded %d bodies.\n', numel(bodies));
 fprintf('\n=== PHASE 1: Beam search ===\n');
 
 opts = struct();
-opts.t_xer_min_yr  = 20;     % 15 
-opts.t_xer_max_yr  = 50;     % 60 
+opts.t_xer_min_yr  = 15;
+opts.t_xer_max_yr  = 60;
 opts.t_xer_step_yr = 5;
 opts.vx0_guess     = 10;      % [km/s]
 opts.max_flybys    = 80;
